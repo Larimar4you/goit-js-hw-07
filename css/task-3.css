@@ -1,0 +1,30 @@
+input {
+    min-width: 360px;
+    padding: 8px 16px;
+    font-size: 16px;
+    letter-spacing: 0.04em;
+    color: #2e2f42;
+    border: 1px solid #808080;
+    border-radius: 4px;
+    margin-bottom: 16px;
+}
+
+input:hover {
+    border-color: #000;
+}
+
+input::placeholder {
+    font-size: 16px;
+    font-weight: 400;  
+    line-height: 1.5;  
+    letter-spacing: 0.04em;
+    color: #2e2f42;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 600;  
+    line-height: 1.33;    
+    letter-spacing: 0.04em;
+    color: #2e2f42;
+  }
