@@ -1,9 +1,3 @@
-/* #завдання */
-/*
-Напиши скрипт, який змінює колір фону елемента <body> через інлайн-стиль по кліку на button.change-color 
-і задає це значення кольору текстовим вмістом для span.color.
-*/
-
 `use strict`;
 const body = document.body; 
 const spanColorVal = document.querySelector(".color"); 
